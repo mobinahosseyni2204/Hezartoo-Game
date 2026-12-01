@@ -1,0 +1,54 @@
+{
+ "settings": {
+  "sound": true,
+  "music": true,
+  "fog": false,
+  "speed": 1.0,
+  "language": "fa"
+ },
+ "levels": {
+  "6": {
+   "score": 2105,
+   "time": 34
+  },
+  "1": {
+   "score": 1945,
+   "time": 11
+  },
+  "2": {
+   "score": 2205,
+   "time": 11
+  },
+  "3": {
+   "score": 2130,
+   "time": 18
+  },
+  "11": {
+   "score": 2295,
+   "time": 41
+  },
+  "16": {
+   "score": 2120,
+   "time": 66
+  },
+  "12": {
+   "score": 2090,
+   "time": 74
+  },
+  "13": {
+   "score": 2385,
+   "time": 47
+  },
+  "4": {
+   "score": 2070,
+   "time": 22
+  }
+ },
+ "runs": [],
+ "unlocks": {
+  "0": 5,
+  "1": 2,
+  "2": 4,
+  "3": 2
+ }
+}
